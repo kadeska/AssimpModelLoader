@@ -2,7 +2,7 @@
   FileManager.cpp
 LINK : warning LNK4075: ignoring '/INCREMENTAL' due to '/LTCG' specification
   Generating code
-  Previous IPDB was built with incompatible compiler, fall back to full compilation.
-  All 813 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Previous IPDB not found, fall back to full compilation.
+  All 816 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
   Finished generating code
   AssimpModelLoader.vcxproj -> C:\Users\Herna\source\repos\AssimpModelLoader\x64\Release\AssimpModelLoader.exe
